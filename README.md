@@ -2,7 +2,7 @@
 
 [![tests](https://github.com/clariandns/capa-non-conformites/actions/workflows/tests.yml/badge.svg)](https://github.com/clariandns/capa-non-conformites/actions/workflows/tests.yml)
 
-![Une non-conformité clôturée : les 5 pourquoi, la cause racine et les actions correctives](docs/capture.jpg)
+![Une non-conformité clôturée : les 5 pourquoi, la cause racine et les actions correctives](docs/capture.png)
 
 Quand un défaut est constaté sur une ligne, la norme ISO 9001 demande de le traiter jusqu'au bout : chercher la cause, décider des actions, vérifier qu'elles sont faites, et garder la trace de tout. Cette application suit ce parcours et empêche de sauter une étape.
 
